@@ -1,0 +1,12 @@
+# Optional heavyweight stack described in the project documentation.
+# Install only if you want to replace the lightweight local prototype.
+stable-baselines3
+torch
+transformers
+sentence-transformers
+chromadb
+langchain
+langchain-community
+peft
+accelerate
+bitsandbytes

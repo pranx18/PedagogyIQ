@@ -1,0 +1,42 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*api_key*
+*api-key*
+*apikey*
+*API_KEY*
+*API-KEY*
+*APIKEY*
+GEMINI_API_KEY
+gemini_api_key*
+gemini-api-key*
+*private_key*
+*private-key*
+*privatekey*
+*secret*
+*credentials*
+*.token
+*.credentials
+*service-account*.json
+
+# Local databases and private LLM prompt captures
+*.db
+*.sqlite
+*.sqlite3
+backend/dryrun_prompts.log
+
+# Python and frontend generated files
+__pycache__/
+*.py[cod]
+.venv/
+frontend/node_modules/
+frontend/dist/
+
+# Runtime logs
+*.log

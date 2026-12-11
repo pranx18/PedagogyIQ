@@ -1,0 +1,7 @@
+# Install a matching CUDA-enabled PyTorch wheel first on the training PC.
+# This version range avoids replacing it with a CPU-only wheel.
+torch>=2.5,<3
+transformers==4.46.3
+peft==0.13.2
+accelerate==1.1.1
+psutil==6.1.0

@@ -1,0 +1,2 @@
+FROM C:/Users/HP/Downloads/PedagogyIQ_integrated_project/pedagogyiq/training/output/qwen2.5-0.5b-style-merged-v2
+PARAMETER temperature 0.3
